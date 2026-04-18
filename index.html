@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker</title>
+    <meta name="description" content="Check your password strength requirements easily.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Security Check</h1>
+            <p class="subtitle">Verify your password strength</p>
+            
+            <div class="input-group">
+                <label for="userId">User ID</label>
+                <input type="text" id="userId" placeholder="Enter your User ID">
+            </div>
+
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password">
+            </div>
+
+            <button id="checkBtn">Check Password</button>
+
+            <div class="requirements" id="requirements">
+                <h3>Password must contain:</h3>
+                <ul id="reqList">
+                    <li id="req-cap" class="unmet">At least one uppercase letter (A-Z)</li>
+                    <li id="req-small" class="unmet">At least one lowercase letter (a-z)</li>
+                    <li id="req-spec" class="unmet">At least one special character (!@#$%^&*)</li>
+                </ul>
+                <div class="result-message" id="resultMessage"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
